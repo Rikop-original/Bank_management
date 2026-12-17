@@ -1,28 +1,25 @@
 # 🏦 Bank Management System
 
-A simple, menu-driven Bank Management System built with Python. This project simulates core banking operations, allowing users to create accounts, manage funds, and view account details seamlessly.
+A simple, customer-focused Bank Management System built with Python. This project allows customers to perform essential banking operations—depositing funds, withdrawing money, checking their balance, and applying for or calculating loans.
 
 ## ✨ Features
 
-* **Create New Account:** Register a new customer with an account number, name, account type (Savings/Current), and initial deposit.
-* **Deposit Money:** Add funds to an existing account with real-time balance updates.
-* **Withdraw Money:** Deduct funds securely with built-in checks for sufficient balance.
-* **Balance Inquiry:** View current balance and account holder details.
-* **Modify Account:** Update customer details such as name or account type.
-* **Close Account:** Delete an existing account from the system.
-* **All Account Holders List:** View a summary of all registered accounts (Admin view).
+* **Deposit Money:** Add funds to an existing account with instant balance updates.
+* **Withdraw Money:** Deduct funds securely with built-in validation to prevent overdrafts.
+* **Balance Inquiry:** Quickly view the current account balance.
+* **Loan Management:** Apply for a loan or calculate loan eligibility and EMI details.
 
 ## 🛠️ Technologies Used
 
 * **Language:** Python 3.x
-* **Storage:** [Choose one: File Handling (CSV / JSON / TXT) / SQLite / MySQL / In-Memory Lists & Dictionaries]
+* **Storage:** [Choose one: File Handling (CSV / JSON / TXT) / SQLite / MySQL / In-Memory Variables]
 * **Interface:** [Choose one: Command Line Interface (CLI) / Tkinter GUI / PyQt5 GUI]
 
 ## 🚀 Getting Started
 
 ### Prerequisites
 
-Make sure you have Python installed on your system. You can check by running:
+Make sure you have Python 3 installed on your system. Check your version by running:
 ```bash
 python --version
 ```
@@ -41,38 +38,35 @@ python --version
    ```bash
    pip install -r requirements.txt
    ```
-   *(Skip this step if you only used Python's built-in standard libraries)*
+   *(Skip this step if you only used standard built-in Python modules)*
 
 4. **Run the application:**
    ```bash
    python main.py
    ```
-   *(Replace `main.py` with the actual name of your Python file)*
+   *(Replace `main.py` with the exact name of your Python file)*
 
 ## 📸 Usage / Example Output
 
 ```text
 ====================================
-   WELCOME TO BANK MANAGEMENT SYSTEM
+   WELCOME TO CUSTOMER BANKING
 ====================================
-1. Create New Account
-2. Deposit Amount
-3. Withdraw Amount
-4. Balance Inquiry
-5. Modify Account Details
-6. Close an Account
-7. View All Accounts
-8. Exit
+1. Deposit Money
+2. Withdraw Money
+3. Show Balance
+4. Loan Services
+5. Exit
 
-Enter your choice (1-8): 
+Enter your choice (1-5): 
 ```
 
 ## 🔮 Future Improvements
 
-* Add PIN or password authentication for individual accounts.
-* Generate downloadable transaction history / bank statements.
-* Encrypt sensitive customer data.
-* Upgrade to a web or desktop GUI interface.
+* Add customer login with PIN or password authentication.
+* Save and export mini-statements / transaction history.
+* Add an admin panel to manage multiple customer accounts.
+* Build a graphical user interface (GUI) using Tkinter or PyQt5.
 
 ## 🤝 Contributing
 
